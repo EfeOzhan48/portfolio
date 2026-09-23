@@ -64,4 +64,4 @@ Building this project provided immense technical and product development insight
 
 The codebase for this prototype is kept private as an internal case study. If you would like to discuss the architecture, Lemon Squeezy webhook workflows, or Groq API integration in detail, feel free to reach out:
 
-📫 **Contact:** [ozhanefe33@gmail.com](mailto:ozhanefe33@gmail.com)
+📫 **Contact:** [efe@efeozhan.dev](mailto:efe@efeozhan.dev)

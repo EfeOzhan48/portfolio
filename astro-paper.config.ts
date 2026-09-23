@@ -30,7 +30,7 @@ export default defineAstroPaperConfig({
       name: "linkedin", 
       url: "https://www.linkedin.com/in/durmu%C5%9F-efe-%C3%B6zhan-0719a4323/" 
     },
-    { name: "mail", url: "mailto:ozhanefe33@gmail.com" },
+    { name: "mail", url: "mailto:efe@efeozhan.dev" },
   ],
   shareLinks: [
     { name: "whatsapp", url: "https://wa.me/?text=" },

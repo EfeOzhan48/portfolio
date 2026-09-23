@@ -47,7 +47,7 @@ Here you'll find:
 
 I'm always open to discussing new ideas, collaborating on open-source software, or connecting with fellow engineers.
 
-* **Email:** [ozhanefe33@gmail.com](mailto:ozhanefe33@gmail.com)
+* **Email:** [efe@efeozhan.dev](mailto:efe@efeozhan.dev)
 * **LinkedIn:** [linkedin.com/in/durmuş-efe-özhan-0719a4323](https://www.linkedin.com/in/durmuş-efe-özhan-0719a4323/)
 * **GitHub:** [github.com/EfeOzhan48](https://github.com/EfeOzhan48)
 

@@ -74,4 +74,4 @@ Moving from internal SMTP mailers to third-party Gmail API OAuth integration req
 
 The codebase for this prototype is kept private as an internal case study. If you would like to discuss the Rails mailer architecture, Docker/Kamal configuration, or prompt engineering pipelines in detail, feel free to reach out:
 
-📫 **Contact:** [ozhanefe33@gmail.com](mailto:ozhanefe33@gmail.com)
+📫 **Contact:** [efe@efeozhan.dev](mailto:efe@efeozhan.dev)
