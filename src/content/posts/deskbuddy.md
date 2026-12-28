@@ -57,8 +57,6 @@ The ring runs from 3V3 at low brightness, slightly below the WS2812's rated supp
 
 ![Rolling a die](/projects/deskbuddy-dice.jpg)
 
-![Saying hello](/projects/deskbuddy-hello.jpg)
-
 ## Source Code
 
 Firmware, wiring diagram and 3D files are on [GitHub](https://github.com/EfeOzhan48/deskbuddy).
