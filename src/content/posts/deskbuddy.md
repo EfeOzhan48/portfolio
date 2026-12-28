@@ -53,9 +53,11 @@ The ring runs from 3V3 at low brightness, slightly below the WS2812's rated supp
 
 ![Text sent to the screen](/projects/deskbuddy-message.jpg)
 
-![Setting the focus timer](/projects/deskbuddy-timer.jpg)
+![Setting the focus timer](/projects/deskbuddy-timer-setup.jpg)
 
 ![Rolling a die](/projects/deskbuddy-dice.jpg)
+
+![Sleep mode](/projects/deskbuddy-sleep.jpg)
 
 ## Source Code
 
