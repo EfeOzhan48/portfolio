@@ -16,6 +16,8 @@ description: An ESP32 desk companion with OLED eyes, an LED ring, a focus timer 
 
 **DeskBuddy** is a small desk robot built around an ESP32. I named mine **Zuzu**. It has animated eyes on an OLED screen, a 12-LED ring and a web interface that runs on the robot itself.
 
+![DeskBuddy with rainbow LED ring](/projects/deskbuddy-cover.jpg)
+
 ## Features
 
 - Animated eyes with different moods
@@ -44,6 +46,18 @@ The ring runs from 3V3 at low brightness, slightly below the WS2812's rated supp
 ## Web Interface
 
 <img src="/projects/deskbuddy-web-ui.png" alt="DeskBuddy web interface" width="320" />
+
+## Gallery
+
+![Idle eyes](/projects/deskbuddy-eyes.jpg)
+
+![Text sent to the screen](/projects/deskbuddy-message.jpg)
+
+![Setting the focus timer](/projects/deskbuddy-timer.jpg)
+
+![Rolling a die](/projects/deskbuddy-dice.jpg)
+
+![Saying hello](/projects/deskbuddy-hello.jpg)
 
 ## Source Code
 
