@@ -47,6 +47,26 @@ The ring runs from 3V3 at low brightness, slightly below the WS2812's rated supp
 
 <img src="/projects/deskbuddy-web-ui.png" alt="DeskBuddy web interface" width="320" />
 
+## Devlog
+
+### The first design
+
+![CAD render of the first enclosure design](/projects/deskbuddy-first-design.jpg)
+*CAD render of the first design, which I did not print.*
+
+I started with a base for the breadboard and a separate "head" standing on top, holding the screen and the LED ring. The whole thing was about 13 cm tall, which was too big for a desk companion.
+
+I wanted to keep the large breadboard, so the footprint stayed at 175 × 62 mm. I removed the head, moved the screen to the front wall and laid the ring flat on the lid. The final enclosure is about 5 cm tall.
+
+### Problems along the way
+
+- **LED ring solder joints:** the ring flickered when I touched it. I removed the bad solder and soldered the wires again.
+- **Data line:** the series resistor was not wired correctly, so I removed it and connected the data wire directly. The data wire kept causing trouble, and I later moved it to GPIO16.
+- **Ring mounting:** at first I mounted the ring on the inner face of the lid with the LEDs facing down.
+- **Breadboard space:** the buzzer covered a hole I needed, so I moved it. The push buttons also did not want to sit flat.
+- **Finding the web page:** `zuzu.local` did not open on my phone, so I used the IP address shown on the screen at boot.
+- **Photographing the OLED:** the screen refresh left digits half drawn in photos. A frame taken from a video solved it.
+
 ## Gallery
 
 ![Idle eyes](/projects/deskbuddy-eyes.jpg)
