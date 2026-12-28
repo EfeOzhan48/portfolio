@@ -52,7 +52,7 @@ The ring runs from 3V3 at low brightness, slightly below the WS2812's rated supp
 ### The first design
 
 ![CAD render of the first enclosure design](/projects/deskbuddy-first-design.jpg)
-*CAD render of the first design, which I did not print.*
+_CAD render of the first design, which I did not print._
 
 I started with a base for the breadboard and a separate "head" standing on top, holding the screen and the LED ring. The whole thing was about 13 cm tall, which was too big for a desk companion.
 
